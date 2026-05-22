@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b1020" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="description" content="Klasifikasi 120 ras anjing dengan EfficientNetB0. Upload foto, drag dari website, atau pakai kamera smartphone." />
+  <title>Klasifikasi Ras Anjing — EfficientNetB0</title>
+
+  <!-- Inline SVG favicon (paw icon) — tidak perlu file terpisah -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2338d39f'/%3E%3Cstop offset='1' stop-color='%236c8cff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cg fill='url(%23g)'%3E%3Cellipse cx='25' cy='35' rx='9' ry='13'/%3E%3Cellipse cx='50' cy='25' rx='9' ry='13'/%3E%3Cellipse cx='75' cy='35' rx='9' ry='13'/%3E%3Cellipse cx='15' cy='60' rx='8' ry='11'/%3E%3Cellipse cx='85' cy='60' rx='8' ry='11'/%3E%3Cpath d='M50 50 C 30 50 25 70 25 80 C 25 92 35 92 50 88 C 65 92 75 92 75 80 C 75 70 70 50 50 50 Z'/%3E%3C/g%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-logo">
+        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <linearGradient id="paw-grad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#38d39f" />
+              <stop offset="1" stop-color="#6c8cff" />
+            </linearGradient>
+          </defs>
+          <g fill="url(#paw-grad)">
+            <ellipse cx="25" cy="35" rx="9" ry="13" />
+            <ellipse cx="50" cy="25" rx="9" ry="13" />
+            <ellipse cx="75" cy="35" rx="9" ry="13" />
+            <ellipse cx="15" cy="60" rx="8" ry="11" />
+            <ellipse cx="85" cy="60" rx="8" ry="11" />
+            <path d="M50 50 C 30 50 25 70 25 80 C 25 92 35 92 50 88 C 65 92 75 92 75 80 C 75 70 70 50 50 50 Z" />
+          </g>
+        </svg>
+      </div>
+      <h1>Klasifikasi Ras Anjing</h1>
+      <p class="subtitle">
+        Identifikasi 120 ras anjing dari satu foto · real-time prediction
+      </p>
+
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="metrics-card">
+      <h2>Performa Model (validation set)</h2>
+      <div class="metrics-grid">
+        <div class="metric">
+          <span class="metric-label">Akurasi</span>
+          <span class="metric-value" id="m-accuracy">
+            {{ '%.2f'|format((metrics.accuracy or 0) * 100) }}%
+          </span>
+        </div>
+        <div class="metric">
+          <span class="metric-label">Presisi (macro)</span>
+          <span class="metric-value" id="m-precision">
+            {{ '%.2f'|format((metrics.precision_macro or 0) * 100) }}%
+          </span>
+        </div>
+        <div class="metric">
+          <span class="metric-label">Recall (macro)</span>
+          <span class="metric-value" id="m-recall">
+            {{ '%.2f'|format((metrics.recall_macro or 0) * 100) }}%
+          </span>
+        </div>
+        <div class="metric">
+          <span class="metric-label">F1-Score (macro)</span>
+          <span class="metric-value" id="m-f1">
+            {{ '%.2f'|format((metrics.f1_macro or 0) * 100) }}%
+          </span>
+        </div>
+      </div>
+      <p class="metrics-meta">
+        Validasi pada {{ metrics.validation_images or '—' }} gambar
+        · {{ metrics.training_images or '—' }} gambar latih
+        · best epoch {{ metrics.best_epoch or '—' }}
+        · model size {{ metrics.image_size or '—' }}×{{ metrics.image_size or '—' }} px
+      </p>
+    </section>
+
+    <section class="tabs">
+      <button class="tab-btn active" data-tab="upload">📁 Upload Foto</button>
+      <button class="tab-btn" data-tab="camera">📷 Kamera</button>
+    </section>
+
+    <section class="panel" id="panel-upload">
+      <div class="dropzone" id="dropzone">
+        <input type="file" id="file-input" accept="image/*" hidden />
+        <div class="dropzone-inner">
+          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="17 8 12 3 7 8" />
+            <line x1="12" y1="3" x2="12" y2="15" />
+          </svg>
+          <p class="dz-title"><strong>Tap / klik untuk pilih</strong></p>
+          <p class="dz-sub">atau drag &amp; drop file / gambar dari website lain · paste (Ctrl+V) juga didukung</p>
+          <p class="hint">JPG / PNG / WebP · maksimal 8MB</p>
+        </div>
+      </div>
+
+    </section>
+
+    <section class="panel hidden" id="panel-camera">
+      <div class="camera-wrap">
+        <video id="camera-video" autoplay playsinline muted></video>
+        <canvas id="camera-canvas" hidden></canvas>
+      </div>
+      <div class="camera-controls">
+        <button id="btn-start-cam" class="btn btn-primary">Mulai Kamera</button>
+        <button id="btn-snap" class="btn btn-secondary" disabled>📸 Capture &amp; Prediksi</button>
+        <button id="btn-stop-cam" class="btn btn-ghost" disabled>Stop</button>
+      </div>
+      <p class="hint">Akses kamera butuh HTTPS atau localhost. Di smartphone, kamera belakang akan dipakai otomatis.</p>
+    </section>
+
+    <section class="result-card hidden" id="result-card">
+      <div class="result-header">
+        <div class="result-meta">
+          <span class="badge-success" id="result-badge">✓ Prediksi selesai</span>
+          <span class="inference-time" id="inference-time"></span>
+        </div>
+        <button class="btn-ghost-sm" id="btn-reset" type="button" title="Reset dan coba gambar lain">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="23 4 23 10 17 10"></polyline>
+            <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path>
+          </svg>
+          Coba lagi
+        </button>
+      </div>
+      <div class="result-grid">
+        <div class="result-image-wrap">
+          <h3>Gambar Anda</h3>
+          <img id="result-image" alt="Pratinjau" />
+        </div>
+        <div class="result-preds-wrap">
+          <h3>Prediksi Top-5</h3>
+          <div id="result-preds"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="class-metrics-card hidden" id="class-metrics-card">
+      <h3 id="cm-title">Performa Model untuk Kelas Ini</h3>
+      <div class="class-metrics-grid">
+        <div class="class-metric">
+          <span class="class-metric-label">Precision</span>
+          <span class="class-metric-value" id="cm-precision">—</span>
+        </div>
+        <div class="class-metric">
+          <span class="class-metric-label">Recall</span>
+          <span class="class-metric-value" id="cm-recall">—</span>
+        </div>
+        <div class="class-metric">
+          <span class="class-metric-label">F1-Score</span>
+          <span class="class-metric-value" id="cm-f1">—</span>
+        </div>
+        <div class="class-metric">
+          <span class="class-metric-label">Support</span>
+          <span class="class-metric-value" id="cm-support">—</span>
+        </div>
+      </div>
+      <p class="class-metrics-hint" id="cm-hint">
+        Berdasarkan evaluasi model pada data validasi (validation set).
+      </p>
+    </section>
+
+    <section class="status hidden" id="status">
+      <div class="spinner"></div>
+      <span id="status-text">Memproses…</span>
+    </section>
+
+    <section class="skeleton-card hidden" id="skeleton-card">
+      <div class="skeleton-header">
+        <div class="skeleton-line skeleton-badge"></div>
+        <div class="skeleton-line skeleton-time"></div>
+      </div>
+      <div class="skeleton-grid">
+        <div class="skeleton-image-area">
+          <div class="skeleton-rect skeleton-img"></div>
+        </div>
+        <div class="skeleton-preds-area">
+          <div class="skeleton-line skeleton-subtitle"></div>
+          <div class="skeleton-pred-row"><div class="skeleton-rank"></div><div class="skeleton-pred-detail"><div class="skeleton-line skeleton-label-w"></div><div class="skeleton-line skeleton-bar-w"></div></div><div class="skeleton-line skeleton-pct"></div></div>
+          <div class="skeleton-pred-row"><div class="skeleton-rank"></div><div class="skeleton-pred-detail"><div class="skeleton-line skeleton-label-m"></div><div class="skeleton-line skeleton-bar-m"></div></div><div class="skeleton-line skeleton-pct"></div></div>
+          <div class="skeleton-pred-row"><div class="skeleton-rank"></div><div class="skeleton-pred-detail"><div class="skeleton-line skeleton-label-s"></div><div class="skeleton-line skeleton-bar-s"></div></div><div class="skeleton-line skeleton-pct"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="error hidden" id="error"></section>
+
+    <!-- How it works: konteks akademis untuk penguji yang baru pertama melihat -->
+    <section class="info-card" id="info-card">
+      <h2>Bagaimana cara kerjanya?</h2>
+      <ol class="info-steps">
+        <li>
+          <span class="step-num">1</span>
+          <div>
+            <strong>Gambar dipra-pemroses</strong>
+            <p>Resize ke 224×224 piksel · normalisasi piksel · konversi ke tensor RGB.</p>
+          </div>
+        </li>
+        <li>
+          <span class="step-num">2</span>
+          <div>
+            <strong>EfficientNetB0 mengekstraksi fitur visual</strong>
+            <p>Arsitektur CNN pretrained pada ImageNet (transfer learning) menangkap pola bulu, bentuk telinga, struktur wajah, dll dari 5.3 juta parameter.</p>
+          </div>
+        </li>
+        <li>
+          <span class="step-num">3</span>
+          <div>
+            <strong>Lapisan klasifikasi memilih ras</strong>
+            <p>GlobalAveragePooling → Dropout → Dense(120) → Softmax menghasilkan probabilitas untuk 120 kelas ras.</p>
+          </div>
+        </li>
+        <li>
+          <span class="step-num">4</span>
+          <div>
+            <strong>5 prediksi teratas ditampilkan</strong>
+            <p>Beserta confidence per kelas dan metrik per-kelas (precision/recall/F1) dari pengujian validation set.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+  </main>
+
+  <footer>
+    <p class="footer-tech">EfficientNetB0 · Transfer Learning · TensorFlow/Keras · Flask</p>
+    <p class="footer-citation">
+      Dataset:
+      <a href="http://vision.stanford.edu/aditya86/ImageNetDogs/" target="_blank" rel="noopener">Stanford Dogs</a>
+      (Khosla et al., 2011) · Arsitektur:
+      <a href="https://arxiv.org/abs/1905.11946" target="_blank" rel="noopener">EfficientNet</a>
+      (Tan &amp; Le, 2019)
+    </p>
+    <p class="footer-copyright">&copy; 2026 Howard Halim. All rights reserved.</p>
+  </footer>
+
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

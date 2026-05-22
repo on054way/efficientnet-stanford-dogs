@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.installed.cfg
+
+# Virtual envs
+.venv/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Flask / runtime
+instance/
+.webassets-cache
+static/uploads/*
+!static/uploads/.gitkeep
+
+# Vercel / deploy
+.vercel
+.env
+.env.local
+.env.*.local
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Skripsi pribadi (jangan upload ke public repo)
+*.doc
+*.docx
+
+# Optional: model file (uncomment kalau >100MB dan tidak pakai LFS)
+# model/*.keras
+# model/*.h5

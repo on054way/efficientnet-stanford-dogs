@@ -1,0 +1,17 @@
+# Dependensi yang DIPAKAI saat deploy ke Vercel.
+#
+# @vercel/python builder mencari requirements.txt di folder entry file (api/)
+# DULU, baru fallback ke root. Jadi file ini OTOMATIS dipakai saat deploy —
+# tidak perlu menyalin atau override install command di Vercel UI.
+#
+# Root requirements.txt (TensorFlow penuh) tetap dipakai untuk dev lokal
+# via `python app.py` di luar Vercel.
+
+Flask==3.0.3
+numpy>=1.26,<2.3
+Pillow>=10.3.0
+
+# ai-edge-litert: pengganti resmi tflite-runtime dari Google.
+# Support Python 3.12+ (tflite-runtime hanya sampai 3.11).
+# ~7 MB, cukup untuk inference .tflite tanpa TensorFlow penuh.
+ai-edge-litert>=1.2.0

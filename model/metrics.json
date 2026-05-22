@@ -1,0 +1,16 @@
+{
+  "model_name": "EfficientNetB0",
+  "dataset": "Stanford Dogs (120 breeds)",
+  "training_images": 16508,
+  "validation_images": 4072,
+  "epochs_trained": 21,
+  "best_epoch": 16,
+  "image_size": 224,
+  "batch_size": 32,
+  "accuracy": 0.8507,
+  "precision_macro": 0.8533,
+  "recall_macro": 0.8468,
+  "f1_macro": 0.8467,
+  "val_loss": 0.4907,
+  "note": "Hasil pengujian model EfficientNetB0 pada validation set Stanford Dogs. Precision/Recall/F1 dihitung dengan average='macro' sesuai standar evaluasi multi-class."
+}

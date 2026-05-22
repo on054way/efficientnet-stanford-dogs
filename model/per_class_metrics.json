@@ -1,0 +1,722 @@
+{
+  "n02085620-Chihuahua": {
+    "precision": 0.963,
+    "recall": 0.8667,
+    "f1_score": 0.9123,
+    "support": 30
+  },
+  "n02085782-Japanese_spaniel": {
+    "precision": 0.9231,
+    "recall": 0.973,
+    "f1_score": 0.9474,
+    "support": 37
+  },
+  "n02085936-Maltese_dog": {
+    "precision": 0.8704,
+    "recall": 0.94,
+    "f1_score": 0.9038,
+    "support": 50
+  },
+  "n02086079-Pekinese": {
+    "precision": 0.8889,
+    "recall": 0.8276,
+    "f1_score": 0.8571,
+    "support": 29
+  },
+  "n02086240-Shih-Tzu": {
+    "precision": 0.7234,
+    "recall": 0.8095,
+    "f1_score": 0.764,
+    "support": 42
+  },
+  "n02086646-Blenheim_spaniel": {
+    "precision": 0.9706,
+    "recall": 0.8919,
+    "f1_score": 0.9296,
+    "support": 37
+  },
+  "n02086910-papillon": {
+    "precision": 0.9231,
+    "recall": 0.9231,
+    "f1_score": 0.9231,
+    "support": 39
+  },
+  "n02087046-toy_terrier": {
+    "precision": 0.8529,
+    "recall": 0.8529,
+    "f1_score": 0.8529,
+    "support": 34
+  },
+  "n02087394-Rhodesian_ridgeback": {
+    "precision": 0.8438,
+    "recall": 0.7941,
+    "f1_score": 0.8182,
+    "support": 34
+  },
+  "n02088094-Afghan_hound": {
+    "precision": 0.9375,
+    "recall": 0.9574,
+    "f1_score": 0.9474,
+    "support": 47
+  },
+  "n02088238-basset": {
+    "precision": 0.8718,
+    "recall": 0.9714,
+    "f1_score": 0.9189,
+    "support": 35
+  },
+  "n02088364-beagle": {
+    "precision": 0.7907,
+    "recall": 0.8718,
+    "f1_score": 0.8293,
+    "support": 39
+  },
+  "n02088466-bloodhound": {
+    "precision": 0.8182,
+    "recall": 0.973,
+    "f1_score": 0.8889,
+    "support": 37
+  },
+  "n02088632-bluetick": {
+    "precision": 0.9412,
+    "recall": 0.9412,
+    "f1_score": 0.9412,
+    "support": 34
+  },
+  "n02089078-black-and-tan_coonhound": {
+    "precision": 1.0,
+    "recall": 0.8387,
+    "f1_score": 0.9123,
+    "support": 31
+  },
+  "n02089867-Walker_hound": {
+    "precision": 0.7308,
+    "recall": 0.6333,
+    "f1_score": 0.6786,
+    "support": 30
+  },
+  "n02089973-English_foxhound": {
+    "precision": 0.75,
+    "recall": 0.6774,
+    "f1_score": 0.7119,
+    "support": 31
+  },
+  "n02090379-redbone": {
+    "precision": 0.76,
+    "recall": 0.6552,
+    "f1_score": 0.7037,
+    "support": 29
+  },
+  "n02090622-borzoi": {
+    "precision": 0.9355,
+    "recall": 0.9667,
+    "f1_score": 0.9508,
+    "support": 30
+  },
+  "n02090721-Irish_wolfhound": {
+    "precision": 0.7647,
+    "recall": 0.907,
+    "f1_score": 0.8298,
+    "support": 43
+  },
+  "n02091032-Italian_greyhound": {
+    "precision": 0.8529,
+    "recall": 0.8056,
+    "f1_score": 0.8286,
+    "support": 36
+  },
+  "n02091134-whippet": {
+    "precision": 0.7143,
+    "recall": 0.8108,
+    "f1_score": 0.7595,
+    "support": 37
+  },
+  "n02091244-Ibizan_hound": {
+    "precision": 0.9459,
+    "recall": 0.9459,
+    "f1_score": 0.9459,
+    "support": 37
+  },
+  "n02091467-Norwegian_elkhound": {
+    "precision": 1.0,
+    "recall": 0.9487,
+    "f1_score": 0.9737,
+    "support": 39
+  },
+  "n02091635-otterhound": {
+    "precision": 1.0,
+    "recall": 0.8333,
+    "f1_score": 0.9091,
+    "support": 30
+  },
+  "n02091831-Saluki": {
+    "precision": 0.9048,
+    "recall": 0.95,
+    "f1_score": 0.9268,
+    "support": 40
+  },
+  "n02092002-Scottish_deerhound": {
+    "precision": 0.8864,
+    "recall": 0.8478,
+    "f1_score": 0.8667,
+    "support": 46
+  },
+  "n02092339-Weimaraner": {
+    "precision": 0.9032,
+    "recall": 0.875,
+    "f1_score": 0.8889,
+    "support": 32
+  },
+  "n02093256-Staffordshire_bullterrier": {
+    "precision": 0.697,
+    "recall": 0.7419,
+    "f1_score": 0.7188,
+    "support": 31
+  },
+  "n02093428-American_Staffordshire_terrier": {
+    "precision": 0.625,
+    "recall": 0.625,
+    "f1_score": 0.625,
+    "support": 32
+  },
+  "n02093647-Bedlington_terrier": {
+    "precision": 0.9474,
+    "recall": 1.0,
+    "f1_score": 0.973,
+    "support": 36
+  },
+  "n02093754-Border_terrier": {
+    "precision": 0.8857,
+    "recall": 0.9118,
+    "f1_score": 0.8986,
+    "support": 34
+  },
+  "n02093859-Kerry_blue_terrier": {
+    "precision": 1.0,
+    "recall": 0.9429,
+    "f1_score": 0.9706,
+    "support": 35
+  },
+  "n02093991-Irish_terrier": {
+    "precision": 0.8667,
+    "recall": 0.7879,
+    "f1_score": 0.8254,
+    "support": 33
+  },
+  "n02094114-Norfolk_terrier": {
+    "precision": 0.8387,
+    "recall": 0.7647,
+    "f1_score": 0.8,
+    "support": 34
+  },
+  "n02094258-Norwich_terrier": {
+    "precision": 0.7297,
+    "recall": 0.7297,
+    "f1_score": 0.7297,
+    "support": 37
+  },
+  "n02094433-Yorkshire_terrier": {
+    "precision": 0.6923,
+    "recall": 0.8438,
+    "f1_score": 0.7606,
+    "support": 32
+  },
+  "n02095314-wire-haired_fox_terrier": {
+    "precision": 0.7931,
+    "recall": 0.7419,
+    "f1_score": 0.7667,
+    "support": 31
+  },
+  "n02095570-Lakeland_terrier": {
+    "precision": 0.8485,
+    "recall": 0.7179,
+    "f1_score": 0.7778,
+    "support": 39
+  },
+  "n02095889-Sealyham_terrier": {
+    "precision": 0.9714,
+    "recall": 0.85,
+    "f1_score": 0.9067,
+    "support": 40
+  },
+  "n02096051-Airedale": {
+    "precision": 0.881,
+    "recall": 0.925,
+    "f1_score": 0.9024,
+    "support": 40
+  },
+  "n02096177-cairn": {
+    "precision": 0.8537,
+    "recall": 0.8974,
+    "f1_score": 0.875,
+    "support": 39
+  },
+  "n02096294-Australian_terrier": {
+    "precision": 0.8611,
+    "recall": 0.7949,
+    "f1_score": 0.8267,
+    "support": 39
+  },
+  "n02096437-Dandie_Dinmont": {
+    "precision": 0.9231,
+    "recall": 1.0,
+    "f1_score": 0.96,
+    "support": 36
+  },
+  "n02096585-Boston_bull": {
+    "precision": 0.9167,
+    "recall": 0.9167,
+    "f1_score": 0.9167,
+    "support": 36
+  },
+  "n02097047-miniature_schnauzer": {
+    "precision": 0.6216,
+    "recall": 0.7667,
+    "f1_score": 0.6866,
+    "support": 30
+  },
+  "n02097130-giant_schnauzer": {
+    "precision": 0.6,
+    "recall": 0.871,
+    "f1_score": 0.7105,
+    "support": 31
+  },
+  "n02097209-standard_schnauzer": {
+    "precision": 0.7391,
+    "recall": 0.5484,
+    "f1_score": 0.6296,
+    "support": 31
+  },
+  "n02097298-Scotch_terrier": {
+    "precision": 1.0,
+    "recall": 0.8387,
+    "f1_score": 0.9123,
+    "support": 31
+  },
+  "n02097474-Tibetan_terrier": {
+    "precision": 0.8,
+    "recall": 0.7805,
+    "f1_score": 0.7901,
+    "support": 41
+  },
+  "n02097658-silky_terrier": {
+    "precision": 0.8611,
+    "recall": 0.8611,
+    "f1_score": 0.8611,
+    "support": 36
+  },
+  "n02098105-soft-coated_wheaten_terrier": {
+    "precision": 0.7941,
+    "recall": 0.871,
+    "f1_score": 0.8308,
+    "support": 31
+  },
+  "n02098286-West_Highland_white_terrier": {
+    "precision": 0.7561,
+    "recall": 0.9394,
+    "f1_score": 0.8378,
+    "support": 33
+  },
+  "n02098413-Lhasa": {
+    "precision": 0.7692,
+    "recall": 0.5405,
+    "f1_score": 0.6349,
+    "support": 37
+  },
+  "n02099267-flat-coated_retriever": {
+    "precision": 0.7742,
+    "recall": 0.8,
+    "f1_score": 0.7869,
+    "support": 30
+  },
+  "n02099429-curly-coated_retriever": {
+    "precision": 0.8621,
+    "recall": 0.8333,
+    "f1_score": 0.8475,
+    "support": 30
+  },
+  "n02099601-golden_retriever": {
+    "precision": 0.7714,
+    "recall": 0.9,
+    "f1_score": 0.8308,
+    "support": 30
+  },
+  "n02099712-Labrador_retriever": {
+    "precision": 0.75,
+    "recall": 0.7059,
+    "f1_score": 0.7273,
+    "support": 34
+  },
+  "n02099849-Chesapeake_Bay_retriever": {
+    "precision": 0.9091,
+    "recall": 0.9091,
+    "f1_score": 0.9091,
+    "support": 33
+  },
+  "n02100236-German_short-haired_pointer": {
+    "precision": 0.931,
+    "recall": 0.9,
+    "f1_score": 0.9153,
+    "support": 30
+  },
+  "n02100583-vizsla": {
+    "precision": 0.7576,
+    "recall": 0.8333,
+    "f1_score": 0.7937,
+    "support": 30
+  },
+  "n02100735-English_setter": {
+    "precision": 0.9524,
+    "recall": 0.625,
+    "f1_score": 0.7547,
+    "support": 32
+  },
+  "n02100877-Irish_setter": {
+    "precision": 0.9355,
+    "recall": 0.9355,
+    "f1_score": 0.9355,
+    "support": 31
+  },
+  "n02101006-Gordon_setter": {
+    "precision": 0.9286,
+    "recall": 0.8667,
+    "f1_score": 0.8966,
+    "support": 30
+  },
+  "n02101388-Brittany_spaniel": {
+    "precision": 0.8056,
+    "recall": 0.9667,
+    "f1_score": 0.8788,
+    "support": 30
+  },
+  "n02101556-clumber": {
+    "precision": 0.9062,
+    "recall": 0.9667,
+    "f1_score": 0.9355,
+    "support": 30
+  },
+  "n02102040-English_springer": {
+    "precision": 0.8056,
+    "recall": 0.9355,
+    "f1_score": 0.8657,
+    "support": 31
+  },
+  "n02102177-Welsh_springer_spaniel": {
+    "precision": 0.871,
+    "recall": 0.9,
+    "f1_score": 0.8852,
+    "support": 30
+  },
+  "n02102318-cocker_spaniel": {
+    "precision": 0.931,
+    "recall": 0.871,
+    "f1_score": 0.9,
+    "support": 31
+  },
+  "n02102480-Sussex_spaniel": {
+    "precision": 1.0,
+    "recall": 0.9,
+    "f1_score": 0.9474,
+    "support": 30
+  },
+  "n02102973-Irish_water_spaniel": {
+    "precision": 1.0,
+    "recall": 0.7667,
+    "f1_score": 0.8679,
+    "support": 30
+  },
+  "n02104029-kuvasz": {
+    "precision": 0.8333,
+    "recall": 0.6667,
+    "f1_score": 0.7407,
+    "support": 30
+  },
+  "n02104365-schipperke": {
+    "precision": 0.9677,
+    "recall": 1.0,
+    "f1_score": 0.9836,
+    "support": 30
+  },
+  "n02105056-groenendael": {
+    "precision": 0.9375,
+    "recall": 1.0,
+    "f1_score": 0.9677,
+    "support": 30
+  },
+  "n02105162-malinois": {
+    "precision": 0.8966,
+    "recall": 0.8667,
+    "f1_score": 0.8814,
+    "support": 30
+  },
+  "n02105251-briard": {
+    "precision": 0.9286,
+    "recall": 0.8667,
+    "f1_score": 0.8966,
+    "support": 30
+  },
+  "n02105412-kelpie": {
+    "precision": 0.6857,
+    "recall": 0.8,
+    "f1_score": 0.7385,
+    "support": 30
+  },
+  "n02105505-komondor": {
+    "precision": 0.9655,
+    "recall": 0.9333,
+    "f1_score": 0.9492,
+    "support": 30
+  },
+  "n02105641-Old_English_sheepdog": {
+    "precision": 0.8158,
+    "recall": 0.9394,
+    "f1_score": 0.8732,
+    "support": 33
+  },
+  "n02105855-Shetland_sheepdog": {
+    "precision": 0.7941,
+    "recall": 0.871,
+    "f1_score": 0.8308,
+    "support": 31
+  },
+  "n02106030-collie": {
+    "precision": 0.6087,
+    "recall": 0.4667,
+    "f1_score": 0.5283,
+    "support": 30
+  },
+  "n02106166-Border_collie": {
+    "precision": 0.7143,
+    "recall": 0.8333,
+    "f1_score": 0.7692,
+    "support": 30
+  },
+  "n02106382-Bouvier_des_Flandres": {
+    "precision": 0.8889,
+    "recall": 0.8,
+    "f1_score": 0.8421,
+    "support": 30
+  },
+  "n02106550-Rottweiler": {
+    "precision": 0.8333,
+    "recall": 1.0,
+    "f1_score": 0.9091,
+    "support": 30
+  },
+  "n02106662-German_shepherd": {
+    "precision": 0.931,
+    "recall": 0.9,
+    "f1_score": 0.9153,
+    "support": 30
+  },
+  "n02107142-Doberman": {
+    "precision": 0.8182,
+    "recall": 0.9,
+    "f1_score": 0.8571,
+    "support": 30
+  },
+  "n02107312-miniature_pinscher": {
+    "precision": 0.8824,
+    "recall": 0.8333,
+    "f1_score": 0.8571,
+    "support": 36
+  },
+  "n02107574-Greater_Swiss_Mountain_dog": {
+    "precision": 0.7568,
+    "recall": 0.8485,
+    "f1_score": 0.8,
+    "support": 33
+  },
+  "n02107683-Bernese_mountain_dog": {
+    "precision": 0.9762,
+    "recall": 0.9535,
+    "f1_score": 0.9647,
+    "support": 43
+  },
+  "n02107908-Appenzeller": {
+    "precision": 0.7778,
+    "recall": 0.7,
+    "f1_score": 0.7368,
+    "support": 30
+  },
+  "n02108000-EntleBucher": {
+    "precision": 0.9143,
+    "recall": 0.8,
+    "f1_score": 0.8533,
+    "support": 40
+  },
+  "n02108089-boxer": {
+    "precision": 0.8333,
+    "recall": 0.8333,
+    "f1_score": 0.8333,
+    "support": 30
+  },
+  "n02108422-bull_mastiff": {
+    "precision": 0.7692,
+    "recall": 0.9677,
+    "f1_score": 0.8571,
+    "support": 31
+  },
+  "n02108551-Tibetan_mastiff": {
+    "precision": 0.88,
+    "recall": 0.7333,
+    "f1_score": 0.8,
+    "support": 30
+  },
+  "n02108915-French_bulldog": {
+    "precision": 0.875,
+    "recall": 0.9032,
+    "f1_score": 0.8889,
+    "support": 31
+  },
+  "n02109047-Great_Dane": {
+    "precision": 0.8148,
+    "recall": 0.7097,
+    "f1_score": 0.7586,
+    "support": 31
+  },
+  "n02109525-Saint_Bernard": {
+    "precision": 0.9706,
+    "recall": 0.9706,
+    "f1_score": 0.9706,
+    "support": 34
+  },
+  "n02109961-Eskimo_dog": {
+    "precision": 0.55,
+    "recall": 0.3667,
+    "f1_score": 0.44,
+    "support": 30
+  },
+  "n02110063-malamute": {
+    "precision": 0.7,
+    "recall": 0.8,
+    "f1_score": 0.7467,
+    "support": 35
+  },
+  "n02110185-Siberian_husky": {
+    "precision": 0.6,
+    "recall": 0.7105,
+    "f1_score": 0.6506,
+    "support": 38
+  },
+  "n02110627-affenpinscher": {
+    "precision": 0.9259,
+    "recall": 0.8333,
+    "f1_score": 0.8772,
+    "support": 30
+  },
+  "n02110806-basenji": {
+    "precision": 0.881,
+    "recall": 0.9024,
+    "f1_score": 0.8916,
+    "support": 41
+  },
+  "n02110958-pug": {
+    "precision": 1.0,
+    "recall": 0.925,
+    "f1_score": 0.961,
+    "support": 40
+  },
+  "n02111129-Leonberg": {
+    "precision": 0.9545,
+    "recall": 1.0,
+    "f1_score": 0.9767,
+    "support": 42
+  },
+  "n02111277-Newfoundland": {
+    "precision": 0.8462,
+    "recall": 0.8462,
+    "f1_score": 0.8462,
+    "support": 39
+  },
+  "n02111500-Great_Pyrenees": {
+    "precision": 0.7255,
+    "recall": 0.881,
+    "f1_score": 0.7957,
+    "support": 42
+  },
+  "n02111889-Samoyed": {
+    "precision": 0.9091,
+    "recall": 0.9302,
+    "f1_score": 0.9195,
+    "support": 43
+  },
+  "n02112018-Pomeranian": {
+    "precision": 0.9318,
+    "recall": 0.9535,
+    "f1_score": 0.9425,
+    "support": 43
+  },
+  "n02112137-chow": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "support": 39
+  },
+  "n02112350-keeshond": {
+    "precision": 1.0,
+    "recall": 0.9677,
+    "f1_score": 0.9836,
+    "support": 31
+  },
+  "n02112706-Brabancon_griffon": {
+    "precision": 1.0,
+    "recall": 0.9333,
+    "f1_score": 0.9655,
+    "support": 30
+  },
+  "n02113023-Pembroke": {
+    "precision": 0.7674,
+    "recall": 0.9167,
+    "f1_score": 0.8354,
+    "support": 36
+  },
+  "n02113186-Cardigan": {
+    "precision": 0.8333,
+    "recall": 0.6452,
+    "f1_score": 0.7273,
+    "support": 31
+  },
+  "n02113624-toy_poodle": {
+    "precision": 0.7778,
+    "recall": 0.7,
+    "f1_score": 0.7368,
+    "support": 30
+  },
+  "n02113712-miniature_poodle": {
+    "precision": 0.7333,
+    "recall": 0.7097,
+    "f1_score": 0.7213,
+    "support": 31
+  },
+  "n02113799-standard_poodle": {
+    "precision": 0.8125,
+    "recall": 0.8387,
+    "f1_score": 0.8254,
+    "support": 31
+  },
+  "n02113978-Mexican_hairless": {
+    "precision": 0.9375,
+    "recall": 0.9677,
+    "f1_score": 0.9524,
+    "support": 31
+  },
+  "n02115641-dingo": {
+    "precision": 0.84,
+    "recall": 0.6774,
+    "f1_score": 0.75,
+    "support": 31
+  },
+  "n02115913-dhole": {
+    "precision": 0.9643,
+    "recall": 0.9,
+    "f1_score": 0.931,
+    "support": 30
+  },
+  "n02116738-African_hunting_dog": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "support": 33
+  }
+}

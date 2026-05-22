@@ -1,0 +1,19 @@
+# Dependensi untuk dev lokal (Windows / macOS / Linux) — TensorFlow penuh.
+#
+# Untuk deploy ke Vercel, JANGAN pakai file ini — TensorFlow ~500MB tidak muat
+# di limit serverless function. Gunakan requirements-vercel.txt + model .tflite.
+#
+# Versi TF disamakan dengan training notebook (TF 2.20.x). Bila Anda
+# menggunakan Python 3.12+, gunakan TF >= 2.19. Untuk Python 3.10/3.11,
+# tensorflow==2.16.2 juga aman.
+
+Flask==3.0.3
+gunicorn==21.2.0
+numpy>=1.26,<2.3
+Pillow>=10.3.0
+tensorflow>=2.18,<2.21
+
+# Opsional — dukungan format HEIC/HEIF (foto iPhone default).
+# Tanpa ini, file .heic akan ditolak dengan pesan instruksi convert ke JPG.
+# Aman untuk di-skip kalau tidak butuh upload foto iPhone langsung.
+pillow-heif>=0.18.0
